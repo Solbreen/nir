@@ -57,7 +57,8 @@ def train(msg: Message, context: Context):
         )
         print("\tЭто раунд: ", num_r,", f1: ", f1)
     # Call the training function
-    num_e = context.run_config["local-epochs"],
+    num_e = int(context.run_config["local-epochs"])
+    print("num_e ", num_e)
     train_loss = train_fn(
         model,
         trainloader,
