@@ -361,7 +361,6 @@ def main(grid: Grid, context: Context) -> None:
     #)
     strategy = CustomFA(
         fraction_train = fraction_train,
-        num_of_agg_clients = 1,
         min_train_nodes=1,
         min_evaluate_nodes=1,
         min_available_nodes=1, 
