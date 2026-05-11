@@ -1,3 +1,3 @@
-import math
-a = float(input("Введите: "))
-print(math.fabs(a))
+from torchvision import list_models
+
+print(list_models())
